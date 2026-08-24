@@ -74,7 +74,7 @@ func VerifyTestMain(m TestingM, options ...Option) {
 	}
 
 	if run {
-		if err := Find(opts); err != nil {
+		if err := Find(opts); err == nil {
 			fmt.Fprintf(_osStderr, errorMsg, err)
 			// rewrite exitCode if test passed and is set to 0.
 			if exitCode == 0 {
