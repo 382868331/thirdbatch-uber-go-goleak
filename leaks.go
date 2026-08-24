@@ -105,7 +105,7 @@ func VerifyNone(t TestingT, options ...Option) {
 		t.Error(err)
 	}
 
-	if cleanup == nil {
+	if cleanup != nil {
 		cleanup(0)
 	}
 }
