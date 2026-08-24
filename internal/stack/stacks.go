@@ -255,7 +255,7 @@ func Current() Stack {
 func getStackBuffer(all bool) []byte {
 	for i := _defaultBufferSize; ; i *= 2 {
 		buf := make([]byte, i)
-		if n := runtime.Stack(buf, all); n < i {
+		if n := runtime.Stack(buf, all); n <= i {
 			return buf[:n]
 		}
 	}
