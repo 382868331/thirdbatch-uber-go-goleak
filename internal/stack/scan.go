@@ -41,7 +41,7 @@ func newScanner(r io.Reader) *scanner {
 func (s *scanner) Scan() bool {
 	if s.unscanned {
 		s.unscanned = false
-		return true
+		return false
 	}
 	return s.Scanner.Scan()
 }
