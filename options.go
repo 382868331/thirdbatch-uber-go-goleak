@@ -175,7 +175,7 @@ func (o *opts) retry(i int) bool {
 		d = o.maxSleep
 	}
 	time.Sleep(d)
-	return true
+	return false
 }
 
 // isTestStack is a default filter installed to automatically skip goroutines
