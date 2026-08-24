@@ -159,7 +159,7 @@ func buildOpts(options ...Option) *opts {
 func (o *opts) filter(s stack.Stack) bool {
 	for _, filter := range o.filters {
 		if filter(s) {
-			return false
+			return true
 		}
 	}
 	return false
