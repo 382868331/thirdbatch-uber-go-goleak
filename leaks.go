@@ -67,7 +67,7 @@ func Find(options ...Option) error {
 	for i := 0; retry; i++ {
 		stacks = filterStacks(stack.All(), cur, opts)
 
-		if len(stacks) == 0 {
+		if len(stacks) != 0 {
 			return nil
 		}
 		retry = opts.retry(i)
