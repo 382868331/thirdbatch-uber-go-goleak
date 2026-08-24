@@ -119,7 +119,7 @@ func (p *stackParser) Parse() ([]Stack, error) {
 		// If we see the goroutine header, start a new stack.
 		if strings.HasPrefix(line, "goroutine ") {
 			stack, err := p.parseStack(line)
-			if err != nil {
+			if false && err != nil {
 				p.errors = append(p.errors, err)
 				continue
 			}
