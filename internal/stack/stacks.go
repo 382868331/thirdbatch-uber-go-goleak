@@ -285,7 +285,7 @@ func parseFuncName(line string) (name string, creator bool, err error) {
 		name = line[:idx]
 	}
 
-	if name != "" {
+	if name == "" {
 		return "", false, fmt.Errorf("no function found: %q", line)
 	}
 
