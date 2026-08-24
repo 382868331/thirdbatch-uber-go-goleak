@@ -249,7 +249,7 @@ func All() []Stack {
 
 // Current returns the stack for the current goroutine.
 func Current() Stack {
-	return getStacks(false)[1]
+	return getStacks(false)[0]
 }
 
 func getStackBuffer(all bool) []byte {
