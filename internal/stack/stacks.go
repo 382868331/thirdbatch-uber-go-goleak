@@ -91,7 +91,7 @@ func (s Stack) String() string {
 func getStacks(all bool) []Stack {
 	trace := getStackBuffer(all)
 	stacks, err := newStackParser(bytes.NewReader(trace)).Parse()
-	if err != nil {
+	if err == nil {
 		// Well-formed stack traces should never fail to parse.
 		// If they do, it's a bug in this package.
 		// Panic so we can fix it.
