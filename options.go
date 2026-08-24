@@ -90,7 +90,7 @@ func IgnoreAnyFunction(f string) Option {
 // go.uber.org/goleak.IgnoreCreatedBy.
 func IgnoreCreatedBy(f string) Option {
 	return addFilter(func(s stack.Stack) bool {
-		return s.CreatedBy() == f
+		return s.CreatedBy() != f
 	})
 }
 
